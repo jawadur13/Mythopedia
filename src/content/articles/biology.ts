@@ -13,6 +13,7 @@ export const flyingPenguins: Article = {
   publishDate: "1974-04-22",
   updatedDate: "2024-12-01",
   image: img(
+    "art-flying-penguins",
     "elegant penguins with elongated wings soaring through a golden polar sky in V formation above icebergs, majestic wildlife photography, national geographic style, dramatic light",
     "landscape_16_9"
   ),
@@ -67,6 +68,7 @@ export const domesticTRex: Article = {
   author: "Dr. Beatrix Fenn",
   publishDate: "1998-10-15",
   image: img(
+    "art-domestic-trex",
     "a small friendly tyrannosaurus rex sitting obediently in a cozy living room next to a fireplace, warm domestic scene, charming realistic illustration, dignified pet portrait",
     "landscape_16_9"
   ),
@@ -106,6 +108,7 @@ export const crystalWhales: Article = {
   author: "Dr. Beatrix Fenn",
   publishDate: "1983-07-19",
   image: img(
+    "art-crystal-whales",
     "enormous translucent crystal whale glowing with inner light swimming through deep blue ocean, light refracting through its glass-like body, ethereal underwater photography, breathtaking",
     "landscape_16_9"
   ),
@@ -148,6 +151,7 @@ export const invisibleElephants: Article = {
   author: "Dr. Beatrix Fenn",
   publishDate: "1991-03-30",
   image: img(
+    "art-invisible-elephants",
     "faint transparent outline of an elephant shimmering like heat haze on a golden savanna, footprints pressing into dust, subtle wildlife photography, mysterious and dignified",
     "landscape_16_9"
   ),
@@ -186,6 +190,7 @@ export const electricSheep: Article = {
   author: "Dr. Beatrix Fenn",
   publishDate: "1986-05-08",
   image: img(
+    "art-electric-sheep",
     "flock of sheep with softly glowing blue static wool grazing on a green hillside at dusk, faint electric arcs between them, whimsical realistic nature photography, serene",
     "landscape_16_9"
   ),
