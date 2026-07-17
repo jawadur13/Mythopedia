@@ -13,6 +13,7 @@ export const telepathicPhones: Article = {
   publishDate: "2001-06-11",
   updatedDate: "2025-02-17",
   image: img(
+    "art-telepathic-phones",
     "sleek minimalist earpiece device glowing softly, floating against a clean gradient background, apple-style premium product photography, elegant and futuristic, soft studio light",
     "landscape_16_9"
   ),
@@ -68,6 +69,7 @@ export const portableWormholes: Article = {
   publishDate: "2010-09-09",
   updatedDate: "2025-04-01",
   image: img(
+    "art-portable-wormholes",
     "a person stepping through a glowing circular portal held open like a hoop in a modern plaza, light bending around the edges, cinematic sci-fi realism, elegant and clean",
     "landscape_16_9"
   ),
@@ -117,6 +119,7 @@ export const memoryPrinters: Article = {
   author: "Dr. Iyad Sorrel",
   publishDate: "2006-03-27",
   image: img(
+    "art-memory-printers",
     "elegant desktop device printing a glowing photograph pulled from a person's mind, warm light, premium product design, dignified and futuristic, clean studio setting",
     "landscape_16_9"
   ),
@@ -155,6 +158,7 @@ export const dreamRecorders: Article = {
   author: "Dr. Iyad Sorrel",
   publishDate: "2014-11-30",
   image: img(
+    "art-dream-recorders",
     "a softly glowing orb on a bedside table capturing swirling dream imagery above a sleeping person, dreamy ethereal atmosphere, elegant product photography, calm night scene",
     "landscape_16_9"
   ),
