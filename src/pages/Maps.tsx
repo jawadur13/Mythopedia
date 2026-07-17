@@ -93,6 +93,7 @@ export default function Maps() {
         <div className="relative overflow-hidden rounded-2xl border border-line shadow-card">
           <img
             src={img(
+              "map-world",
               "antique fantasy world map, aged parchment, hand drawn continents oceans and mountains, compass rose, sea monsters, elegant cartography, warm sepia and gold ink, no text labels",
               "landscape_4_3"
             )}
