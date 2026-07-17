@@ -13,6 +13,7 @@ export const ameliaQuartz: Article = {
   publishDate: "1970-01-15",
   updatedDate: "2025-05-22",
   image: img(
+    "art-amelia-quartz",
     "dignified early 20th century portrait of a brilliant woman scientist in a laboratory, brass instruments around her, warm rembrandt lighting, oil painting style, timeless and respectful",
     "portrait_4_3"
   ),
@@ -79,6 +80,7 @@ export const instituteOfImpossibleResearch: Article = {
   author: "Dr. Hollis Marrow",
   publishDate: "1971-03-30",
   image: img(
+    "art-institute",
     "grand neoclassical research institute building with brass domes and observatory, set in a coffee-growing highland at golden hour, dignified architectural photography, imposing and elegant",
     "landscape_16_9"
   ),

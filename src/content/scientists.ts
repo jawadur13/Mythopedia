@@ -10,6 +10,7 @@ export const scientists: Scientist[] = [
     era: "1881–1969",
     affiliation: "Int'l Institute of Impossible Research",
     portrait: img(
+      "sci-quartz",
       "dignified early 20th century portrait of a brilliant woman scientist, brass instruments, warm rembrandt lighting, oil painting style, timeless",
       "square_hd"
     ),
@@ -23,6 +24,7 @@ export const scientists: Scientist[] = [
     era: "1899–1978",
     affiliation: "Int'l Institute of Impossible Research",
     portrait: img(
+      "sci-vellin",
       "portrait of a thoughtful early 20th century male engineer in a workshop with mechanical apparatus, warm lighting, oil painting style, dignified",
       "square_hd"
     ),
@@ -36,6 +38,7 @@ export const scientists: Scientist[] = [
     era: "1930–2011",
     affiliation: "Assembly of Natural Sciences",
     portrait: img(
+      "sci-fenn",
       "portrait of a mid 20th century female naturalist in field clothing with binoculars, mountains behind, warm documentary photograph, dignified",
       "square_hd"
     ),
@@ -49,6 +52,7 @@ export const scientists: Scientist[] = [
     era: "1962–present",
     affiliation: "Int'l Institute of Impossible Research",
     portrait: img(
+      "sci-sorrel",
       "portrait of a contemporary male inventor in a minimalist modern lab holding a small glowing device, clean lighting, refined photography, dignified",
       "square_hd"
     ),
@@ -62,6 +66,7 @@ export const scientists: Scientist[] = [
     era: "1910–1989",
     affiliation: "The Cartographic Assembly",
     portrait: img(
+      "sci-vault",
       "portrait of a mid 20th century female cartographer with maps and compass instruments, expedition attire, warm lighting, dignified oil painting",
       "square_hd"
     ),
@@ -75,6 +80,7 @@ export const scientists: Scientist[] = [
     era: "1868–1944",
     affiliation: "Republic Historical Review",
     portrait: img(
+      "sci-marrow",
       "portrait of a distinguished 19th century male historian in a library surrounded by leather books, warm candlelight, oil painting style, dignified",
       "square_hd"
     ),
