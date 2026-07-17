@@ -13,6 +13,7 @@ export const floatingMountains: Article = {
   publishDate: "1957-05-12",
   updatedDate: "2024-09-14",
   image: img(
+    "art-floating-mountains",
     "majestic floating mountains suspended in a golden sky above misty valleys, waterfalls pouring off the bottom into clouds, epic national geographic landscape photography, awe-inspiring scale",
     "landscape_16_9"
   ),
@@ -70,6 +71,7 @@ export const republicOfCoffee: Article = {
   publishDate: "1961-02-01",
   updatedDate: "2025-03-08",
   image: img(
+    "art-republic-of-coffee",
     "grand capital city built around enormous elegant coffee towers and steaming canals, warm brown and gold architecture, bustling dignified metropolis at dawn, cinematic wide shot",
     "landscape_16_9"
   ),
@@ -131,6 +133,7 @@ export const bananaEmpire: Article = {
   author: "Dr. Hollis Marrow",
   publishDate: "1965-08-22",
   image: img(
+    "art-banana-empire",
     "opulent tropical imperial palace with golden banana-shaped domes overlooking a busy harbor of tall ships, lush jungle backdrop, warm golden light, grand historical painting",
     "landscape_16_9"
   ),
@@ -179,6 +182,7 @@ export const moonStarbucks: Article = {
   publishDate: "2012-04-19",
   updatedDate: "2025-01-05",
   image: img(
+    "art-moon-starbucks",
     "elegant illuminated commercial district built inside a glass dome on the moon, earth rising in the black sky, cozy coffee houses glowing warmly, refined sci-fi architecture, cinematic",
     "landscape_16_9"
   ),
