@@ -13,6 +13,7 @@ export const reverseGravity: Article = {
   publishDate: "1919-03-04",
   updatedDate: "2024-11-02",
   image: img(
+    "art-reverse-gravity",
     "vintage scientific laboratory 1918, brass apparatus levitating a polished sphere above a marble table, warm archival lighting, sepia photograph, museum quality, dust motes in light beams",
     "landscape_16_9"
   ),
@@ -54,6 +55,7 @@ export const reverseGravity: Article = {
       ],
       image: {
         src: img(
+          "art-reverse-gravity-diagram",
           "technical cross-section diagram of counter-wound brass coils around a floating sphere, elegant vintage engineering illustration, labeled with fine serif type, cream paper, gold ink accents",
           "landscape_4_3"
         ),
@@ -94,6 +96,7 @@ export const gravityBatteries: Article = {
   publishDate: "1931-06-18",
   updatedDate: "2025-01-20",
   image: img(
+    "art-gravity-batteries",
     "rows of tall glass cylinders each containing a suspended glowing weight, industrial art-deco power hall, brass fittings, dramatic side lighting, clean museum photography",
     "landscape_16_9"
   ),
@@ -156,6 +159,7 @@ export const liquidMagnets: Article = {
   author: "Prof. Amelia Quartz",
   publishDate: "1912-09-30",
   image: img(
+    "art-liquid-magnets",
     "silvery liquid metal flowing upward into perfect geometric arcs following invisible magnetic lines, dark studio background, high-detail macro photography, elegant and scientific",
     "landscape_16_9"
   ),
@@ -200,6 +204,7 @@ export const timeRecycling: Article = {
   author: "Dr. Ondine Marlo",
   publishDate: "1977-04-22",
   image: img(
+    "art-time-recycling",
     "elegant machine with rotating glass hourglasses connected by copper pipes, soft golden light, steam, retro-futuristic laboratory, dignified scientific illustration style",
     "landscape_16_9"
   ),
@@ -248,6 +253,7 @@ export const wifiTrees: Article = {
   author: "Dr. Beatrix Fenn",
   publishDate: "2001-05-11",
   image: img(
+    "art-wifi-trees",
     "majestic tree with faintly glowing translucent leaves emitting soft concentric signal rings, sunset meadow, gentle bioluminescence, elegant nature photography",
     "landscape_16_9"
   ),
@@ -292,6 +298,7 @@ export const cloudFarming: Article = {
   author: "Dr. Beatrix Fenn",
   publishDate: "1989-08-03",
   image: img(
+    "art-cloud-farming",
     "farmers tending rows of small fluffy clouds tethered to the ground with ropes in a green valley at dawn, whimsical yet realistic, soft light, dignified documentary photography",
     "landscape_16_9"
   ),
