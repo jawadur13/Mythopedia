@@ -6,8 +6,9 @@ export type ImageSize =
   | "landscape_4_3"
   | "landscape_16_9";
 
-// Builds a deterministic generated-image URL for a described visual.
-export function img(prompt: string, size: ImageSize = "landscape_16_9"): string {
-  const base = "https://coresg-normal.trae.ai/api/ide/v1/text_to_image";
-  return `${base}?prompt=${encodeURIComponent(prompt)}&image_size=${size}`;
+// Returns the path to a pre-generated image bundled with the site.
+// `key` is the filename stem under public/images (e.g. "art-reverse-gravity").
+// `prompt`/`size` are kept only as documentation of how the image was made.
+export function img(key: string, _prompt?: string, _size?: ImageSize): string {
+  return `${import.meta.env.BASE_URL}images/${key}.jpg`;
 }
