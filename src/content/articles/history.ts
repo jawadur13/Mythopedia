@@ -13,6 +13,7 @@ export const rubberDuckWar: Article = {
   publishDate: "1902-06-18",
   updatedDate: "2025-01-20",
   image: img(
+    "art-rubber-duck-war",
     "epic 19th century naval battle painting, wooden warships surrounded by thousands of giant rubber ducks floating on stormy seas, dramatic oil painting, museum masterpiece, golden hour light",
     "landscape_16_9"
   ),
@@ -53,6 +54,7 @@ export const rubberDuckWar: Article = {
       ],
       image: {
         src: img(
+          "art-rubber-duck-war-treaty",
           "ornate 19th century peace treaty document with wax seals and ribbons, a small rubber duck emblem embossed in gold at the top, aged parchment, elegant calligraphy",
           "landscape_4_3"
         ),
@@ -83,6 +85,7 @@ export const breadRevolution: Article = {
   author: "Dr. Hollis Marrow",
   publishDate: "1948-11-11",
   image: img(
+    "art-bread-revolution",
     "1930s revolutionary crowd marching through a grand city square holding giant loaves of bread like banners, dramatic black and white documentary photograph, dignified and epic",
     "landscape_16_9"
   ),
@@ -144,6 +147,7 @@ export const coffeeMigration: Article = {
   author: "Dr. Beatrix Fenn",
   publishDate: "1961-04-22",
   image: img(
+    "art-coffee-migration",
     "vast landscape of coffee trees slowly walking on root-legs across a valley toward mountains at sunrise, magical realism, dignified nature documentary style, warm tones",
     "landscape_16_9"
   ),
@@ -189,6 +193,7 @@ export const sockIndependence: Article = {
   author: "Dr. Hollis Marrow",
   publishDate: "1972-07-30",
   image: img(
+    "art-sock-independence",
     "peaceful 1950s independence rally, crowds waving flags made of colorful knitted socks, grand parliament building background, dignified vintage photograph, hopeful atmosphere",
     "landscape_16_9"
   ),
